@@ -1,0 +1,9 @@
+project: savantenvs/pedalboard
+target: audiofile-fuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/audiofile-fuzzer/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/audiofile_fuzzer
+    libfuzzer: true
+    timeout: 5
